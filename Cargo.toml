@@ -1,0 +1,17 @@
+[package]
+name = "clayers"
+version = "0.1.0"
+edition = "2021"
+authors = ["Marcus Lee"]
+description = "Layer key-value configuration files and print the effective map."
+license = "MIT"
+
+[lib]
+name = "clayers"
+path = "src/lib.rs"
+
+[[bin]]
+name = "clayers"
+path = "src/main.rs"
+
+[dependencies]
